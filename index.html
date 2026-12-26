@@ -90,7 +90,18 @@ section{padding:65px 6%}
 <section class="contact" id="contact">
 <h2 class="heading" data-kk="Жобаңызды талқылайық" data-ru="Обсудим ваш проект">Жобаңызды талқылайық</h2>
 <p data-kk="Сайт жасатқыңыз келе ме? WhatsApp арқылы жазыңыз." data-ru="Хотите заказать сайт? Напишите нам в WhatsApp.">Сайт жасатқыңыз келе ме? WhatsApp арқылы жазыңыз.</p>
-<a class="btn" href="https://wa.me/77478984752" target="_blank">WhatsApp →</a>
+<form onsubmit="sendOrder(event)" class="order-form">
+  <input id="clientName" type="text" placeholder="Атыңыз" required>
+  <input id="clientPhone" type="tel" placeholder="Телефон нөміріңіз" required>
+  <select id="clientService" required>
+    <option value="">Қызметті таңдаңыз</option>
+    <option>Сайт жасау</option>
+    <option>Веб-дизайн</option>
+    <option>Мобильді нұсқа</option>
+  </select>
+  <button class="btn" type="submit">Өтінім жіберу →</button>
+</form>
+  <a class="btn" href="https://wa.me/77478984752" target="_blank">WhatsApp →</a>
 </section>
 
 <footer>© 2026 WebCraft. All rights reserved.</footer>
@@ -104,6 +115,17 @@ el.textContent=el.dataset[currentLang];
 });
 document.querySelector(".lang").textContent=currentLang==="kk"?"RU":"ҚАЗ";
 document.documentElement.lang=currentLang;
+}
+function sendOrder(event) {
+  event.preventDefault();
+
+  const name = document.getElementById("clientName").value;
+  const phone = document.getElementById("clientPhone").value;
+  const service = document.getElementById("clientService").value;
+
+  const message = `Сәлеметсіз бе! Менің атым ${name}. Телефоным: ${phone}. Маған ${service} қажет.`;
+
+  window.open("https://wa.me/77478984752?text=" + encodeURIComponent(message), "_blank");
 }
 </script>
 </body>
