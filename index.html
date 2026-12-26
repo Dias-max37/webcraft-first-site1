@@ -46,6 +46,36 @@ section{padding:65px 6%}
 .cards{grid-template-columns:1fr}
 .heading{font-size:30px}
 }
+.project{
+  position:relative;
+  overflow:hidden;
+  min-height:220px;
+  display:flex;
+  flex-direction:column;
+  justify-content:flex-end;
+  background:linear-gradient(135deg,#29251d,#111);
+  transition:.4s;
+}
+.project:hover{
+  transform:translateY(-8px);
+  border-color:#c9a45c;
+}
+.project h3{
+  font-size:24px;
+  color:#c9a45c;
+}
+.project p{
+  line-height:1.7;
+}
+.project::before{
+  content:"✦";
+  position:absolute;
+  top:20px;
+  right:25px;
+  font-size:55px;
+  color:#c9a45c;
+  opacity:.25;
+}
 </style>
 </head>
 <body>
