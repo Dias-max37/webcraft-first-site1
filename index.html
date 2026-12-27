@@ -703,13 +703,25 @@ function sendQuickOrder(event, kkMessage, ruMessage) {
 function sendOrder(event) {
     event.preventDefault();
 
-    const name = document.getElementById("clientName").value.trim();
-    const phone = document.getElementById("clientPhone").value.trim();
-
+    const nameInput = document.getElementById("clientName");
+    const phoneInput = document.getElementById("clientPhone");
     const serviceSelect = document.getElementById("clientService");
+
+    const name = nameInput.value.trim();
+    const phone = phoneInput.value.trim();
+
     const selectedOption = serviceSelect.options[serviceSelect.selectedIndex];
 
-    const service = selectedOption.dataset[currentLang];
+    const service = selectedOption
+        ? (selectedOption.getAttribute("data-" + currentLang) || selectedOption.textContent.trim())
+        : "";
+
+    if (!name || !phone || !service) {
+        alert(currentLang === "ru"
+            ? "Пожалуйста, заполните все поля."
+            : "Барлық жолды толтырыңыз.");
+        return;
+    }
 
     let message;
 
@@ -721,11 +733,11 @@ function sendOrder(event) {
             `Сәлеметсіз бе! Менің атым ${name}. Телефон нөмірім: ${phone}. Маған ${service} қызметі қажет.`;
     }
 
-    window.open(
+    const whatsappURL =
         "https://wa.me/77478984752?text=" +
-        encodeURIComponent(message),
-        "_blank"
-    );
+        encodeURIComponent(message);
+
+    window.open(whatsappURL, "_blank");
 }
 </script>
 
