@@ -4,188 +4,671 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>WebCraft | Premium Digital Studio</title>
+
 <style>
-*{margin:0;padding:0;box-sizing:border-box}
-html{scroll-behavior:smooth}
-body{font-family:Arial,sans-serif;background:#0b0b0b;color:#fff}
-header{padding:22px 7%;display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid #292929}
-.logo{font-size:26px;font-weight:bold;letter-spacing:2px}
-.logo span,.gold{color:#c9a45c}
-nav{display:flex;align-items:center;gap:22px}
-nav a{color:#ddd;text-decoration:none;font-size:14px}
-.lang{background:transparent;color:#c9a45c;border:1px solid #c9a45c;padding:8px 12px;cursor:pointer}
-.hero{padding:110px 8%;background:linear-gradient(120deg,#111,#242018);min-height:490px;display:flex;flex-direction:column;justify-content:center}
-.tag{color:#c9a45c;letter-spacing:4px;font-size:12px}
-h1{font-size:clamp(40px,7vw,72px);max-width:800px;line-height:1.1;margin:24px 0}
-.hero p{color:#aaa;max-width:540px;line-height:1.8;margin-bottom:30px}
-.btn{display:inline-block;background:#c9a45c;color:#111;text-decoration:none;padding:15px 25px;border-radius:4px;font-weight:bold;transition:.3s}
-.btn:hover{transform:translateY(-4px);background:#e2c17d}
-section{padding:85px 8%}
-.heading{font-size:36px;margin-bottom:38px}
-.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
-.card{background:#171717;border:1px solid #303030;padding:30px;border-radius:9px;transition:.3s}
-.card:hover{transform:translateY(-7px);border-color:#c9a45c}
-.card h3{color:#c9a45c;margin:18px 0}
-.card p{color:#aaa;line-height:1.7;font-size:14px}
-.price{font-size:22px;margin-top:22px;font-weight:bold}
-.portfolio{background:#141414}
-.project{background:#202020;padding:35px;border-radius:8px;border:1px solid #333}
-.project h3{margin-bottom:12px;color:#c9a45c}
-.project p{color:#aaa}
-.contact{text-align:center;background:#171717}
-.contact p{color:#aaa;margin:18px 0 30px}
-footer{text-align:center;padding:25px;color:#777;border-top:1px solid #292929}
-@keyframes appear{from{opacity:0;transform:translateY(25px)}to{opacity:1;transform:translateY(0)}}
-.hero>*{animation:appear .8s ease both}
-@media(max-width:700px){
-header{flex-wrap:wrap;gap:18px;padding:20px 5%}
-nav{width:100%;justify-content:space-between;gap:8px}
-nav a{font-size:12px}
-.hero{padding:80px 6%}
-section{padding:65px 6%}
-.cards{grid-template-columns:1fr}
-.heading{font-size:30px}
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
 }
-.project{
-  position:relative;
-  overflow:hidden;
-  min-height:220px;
-  display:flex;
-  flex-direction:column;
-  justify-content:flex-end;
-  background:linear-gradient(135deg,#29251d,#111);
-  transition:.4s;
+
+html {
+    scroll-behavior: smooth;
 }
-.project:hover{
-  transform:translateY(-8px);
-  border-color:#c9a45c;
+
+body {
+    font-family: Arial, sans-serif;
+    background: #0b0b0b;
+    color: #fff;
 }
-.project h3{
-  font-size:24px;
-  color:#c9a45c;
+
+header {
+    padding: 22px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid #292929;
 }
-.project p{
-  line-height:1.7;
+
+.logo {
+    font-size: 26px;
+    font-weight: bold;
+    letter-spacing: 2px;
 }
-.project::before{
-  content:"✦";
-  position:absolute;
-  top:20px;
-  right:25px;
-  font-size:55px;
-  color:#c9a45c;
-  opacity:.25;
+
+.logo span, .gold {
+    color: #c9a45c;
+}
+
+nav {
+    display: flex;
+    align-items: center;
+    gap: 22px;
+}
+
+nav a {
+    color: #ddd;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.lang {
+    background: transparent;
+    color: #c9a45c;
+    border: 1px solid #c9a45c;
+    padding: 8px 12px;
+    cursor: pointer;
+}
+
+.hero {
+    padding: 110px 8%;
+    background: linear-gradient(120deg,#111,#242018);
+    min-height: 490px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.tag {
+    color: #c9a45c;
+    letter-spacing: 4px;
+    font-size: 12px;
+}
+
+h1 {
+    font-size: clamp(40px,7vw,72px);
+    max-width: 800px;
+    line-height: 1.1;
+    margin: 24px 0;
+}
+
+.hero p {
+    color: #aaa;
+    max-width: 540px;
+    line-height: 1.8;
+    margin-bottom: 30px;
+}
+
+.btn {
+    display: inline-block;
+    background: #c9a45c;
+    color: #111;
+    text-decoration: none;
+    padding: 15px 25px;
+    border-radius: 4px;
+    font-weight: bold;
+    transition: .3s;
+    border: none;
+    cursor: pointer;
+}
+
+.btn:hover {
+    transform: translateY(-4px);
+    background: #e2c17d;
+}
+
+section {
+    padding: 85px 8%;
+}
+
+.heading {
+    font-size: 36px;
+    margin-bottom: 38px;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 22px;
+}
+
+.card {
+    background: #171717;
+    border: 1px solid #303030;
+    padding: 30px;
+    border-radius: 9px;
+    transition: .3s;
+}
+
+.card:hover {
+    transform: translateY(-7px);
+    border-color: #c9a45c;
+}
+
+.card h3 {
+    color: #c9a45c;
+    margin: 18px 0;
+}
+
+.card p {
+    color: #aaa;
+    line-height: 1.7;
+    font-size: 14px;
+}
+
+.card .btn {
+    margin-top: 22px;
+}
+
+.price {
+    font-size: 22px;
+    margin-top: 22px;
+    font-weight: bold;
+}
+
+.portfolio {
+    background: #141414;
+}
+
+.project {
+    position: relative;
+    overflow: hidden;
+    min-height: 240px;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    background: linear-gradient(135deg,#29251d,#111);
+    padding: 30px;
+    border-radius: 9px;
+    border: 1px solid #333;
+    transition: .4s;
+}
+
+.project:hover {
+    transform: translateY(-8px);
+    border-color: #c9a45c;
+}
+
+.project h3 {
+    font-size: 24px;
+    color: #c9a45c;
+    margin-bottom: 12px;
+}
+
+.project p {
+    color: #aaa;
+    line-height: 1.7;
+    margin-bottom: 20px;
+}
+
+.project::before {
+    content: "✦";
+    position: absolute;
+    top: 15px;
+    right: 25px;
+    font-size: 55px;
+    color: #c9a45c;
+    opacity: .25;
+}
+
+/* AIDAI FLOWERS DETAILS */
+
+.details {
+    background: #0b0b0b;
+}
+
+.detail-box {
+    background: linear-gradient(135deg,#17231c,#111712);
+    border: 1px solid #b69a5b;
+    border-radius: 16px;
+    padding: 45px;
+    box-shadow: 0 15px 45px rgba(0,0,0,.4);
+}
+
+.detail-label {
+    color: #c9a45c;
+    letter-spacing: 4px;
+    font-size: 12px;
+}
+
+.detail-box h2 {
+    color: #d9bd80;
+    font-size: 38px;
+    margin: 18px 0;
+}
+
+.detail-description {
+    color: #bbb;
+    line-height: 1.9;
+    max-width: 650px;
+    margin-bottom: 30px;
+}
+
+.detail-heading {
+    color: #c9a45c;
+    margin: 30px 0 20px;
+    font-size: 22px;
+}
+
+.features {
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+    gap: 15px;
+}
+
+.feature {
+    background: rgba(255,255,255,.04);
+    border: 1px solid #354238;
+    padding: 20px;
+    border-radius: 8px;
+    color: #ddd;
+    line-height: 1.6;
+}
+
+.feature span {
+    color: #c9a45c;
+    margin-right: 8px;
+}
+
+.detail-actions {
+    margin-top: 35px;
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.back-link {
+    color: #c9a45c;
+    text-decoration: none;
+    padding: 15px;
+}
+
+.contact {
+    text-align: center;
+    background: #171717;
+}
+
+.contact p {
+    color: #aaa;
+    margin: 18px 0 30px;
+}
+
+.order-form {
+    max-width: 450px;
+    margin: 30px auto;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.order-form input,
+.order-form select {
+    width: 100%;
+    padding: 15px;
+    background: #252525;
+    border: 1px solid #444;
+    color: white;
+    border-radius: 5px;
+    font-size: 15px;
+}
+
+.order-form input:focus,
+.order-form select:focus {
+    outline: 1px solid #c9a45c;
+}
+
+footer {
+    text-align: center;
+    padding: 25px;
+    color: #777;
+    border-top: 1px solid #292929;
+}
+
+@keyframes appear {
+    from {
+        opacity: 0;
+        transform: translateY(25px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.hero > * {
+    animation: appear .8s ease both;
+}
+
+@media(max-width:700px) {
+    header {
+        flex-wrap: wrap;
+        gap: 18px;
+        padding: 20px 5%;
+    }
+
+    nav {
+        width: 100%;
+        justify-content: space-between;
+        gap: 8px;
+    }
+
+    nav a {
+        font-size: 12px;
+    }
+
+    .hero {
+        padding: 80px 6%;
+    }
+
+    section {
+        padding: 65px 6%;
+    }
+
+    .cards {
+        grid-template-columns: 1fr;
+    }
+
+    .heading {
+        font-size: 30px;
+    }
+
+    .detail-box {
+        padding: 25px 18px;
+    }
+
+    .detail-box h2 {
+        font-size: 30px;
+    }
+
+    .features {
+        grid-template-columns: 1fr;
+    }
 }
 </style>
 </head>
+
 <body>
+
 <header>
-<div class="logo">WEB<span>CRAFT</span></div>
-<nav>
-<a href="#services" data-kk="Қызметтер" data-ru="Услуги">Қызметтер</a>
-<a href="#portfolio" data-kk="Жобалар" data-ru="Проекты">Жобалар</a>
-<a href="#contact" data-kk="Байланыс" data-ru="Контакты">Байланыс</a>
-<button class="lang" onclick="toggleLang()">RU</button>
-</nav>
+    <div class="logo">WEB<span>CRAFT</span></div>
+
+    <nav>
+        <a href="#services" data-kk="Қызметтер" data-ru="Услуги">Қызметтер</a>
+        <a href="#portfolio" data-kk="Жобалар" data-ru="Проекты">Жобалар</a>
+        <a href="#contact" data-kk="Байланыс" data-ru="Контакты">Байланыс</a>
+        <button class="lang" onclick="toggleLang()">RU</button>
+    </nav>
 </header>
 
+<!-- HERO -->
+
 <div class="hero">
-<div class="tag">PREMIUM DIGITAL STUDIO</div>
-<h1 data-kk="Бизнесіңізге арналған заманауи сайттар" data-ru="Современные сайты для вашего бизнеса">Бизнесіңізге арналған заманауи сайттар</h1>
-<p data-kk="Брендіңізді интернетте танытыңыз. Біз стильді, жылдам және телефонға бейімделген сайттар жасаймыз." data-ru="Представьте свой бренд в интернете. Мы создаём стильные, быстрые и адаптивные сайты.">Брендіңізді интернетте танытыңыз. Біз стильді, жылдам және телефонға бейімделген сайттар жасаймыз.</p>
-<a class="btn" href="#contact" data-kk="Жобаны бастау →" data-ru="Начать проект →">Жобаны бастау →</a>
+    <div class="tag">PREMIUM DIGITAL STUDIO</div>
+
+    <h1 data-kk="Бизнесіңізге арналған заманауи сайттар"
+        data-ru="Современные сайты для вашего бизнеса">
+        Бизнесіңізге арналған заманауи сайттар
+    </h1>
+
+    <p data-kk="Брендіңізді интернетте танытыңыз. Біз стильді, жылдам және телефонға бейімделген сайттар жасаймыз."
+       data-ru="Представьте свой бренд в интернете. Мы создаём стильные, быстрые и адаптивные сайты.">
+       Брендіңізді интернетте танытыңыз. Біз стильді, жылдам және телефонға бейімделген сайттар жасаймыз.
+    </p>
+
+    <a class="btn" href="#contact"
+       data-kk="Жобаны бастау →"
+       data-ru="Начать проект →">
+       Жобаны бастау →
+    </a>
 </div>
+
+<!-- SERVICES -->
 
 <section id="services">
-<h2 class="heading" data-kk="Біздің қызметтер" data-ru="Наши услуги">Біздің <span class="gold">қызметтер</span></h2>
-<div class="cards">
-<div class="card"><div class="gold">01 / WEBSITE</div><h3 data-kk="Сайт жасау" data-ru="Создание сайтов">Сайт жасау</h3><p data-kk="Бизнеске арналған заманауи бір беттік сайт." data-ru="Современный одностраничный сайт для бизнеса.">Бизнеске арналған заманауи бір беттік сайт.</p><div class="price">15 000 ₸+</div></div>
-  <a class="btn" href="https://wa.me/77478984752?text=Сайт%20жасауға%20тапсырыс%20бергім%20келеді" target="_blank">Тапсырыс беру →</a>
-<div class="card"><div class="gold">02 / DESIGN</div><h3 data-kk="Веб-дизайн" data-ru="Веб-дизайн">Веб-дизайн</h3><p data-kk="Брендіңізге сай ерекше интерфейс." data-ru="Уникальный интерфейс в стиле вашего бренда.">Брендіңізге сай ерекше интерфейс.</p><div class="price">10 000 ₸+</div></div>
-  <a class="btn" href="https://wa.me/77478984752?text=Веб-дизайнға%20тапсырыс%20бергім%20келеді" target="_blank">Тапсырыс беру →</a>
-<div class="card"><div class="gold">03 / MOBILE</div><h3 data-kk="Мобильді нұсқа" data-ru="Мобильная версия">Мобильді нұсқа</h3><p data-kk="Телефонға бейімделген ыңғайлы сайт." data-ru="Удобный сайт, адаптированный для телефона.">Телефонға бейімделген ыңғайлы сайт.</p><div class="price">5 000 ₸+</div></div>
-  <a class="btn" href="https://wa.me/77478984752?text=Мобильді%20сайтқа%20тапсырыс%20бергім%20келеді" target="_blank">Тапсырыс беру →</a>
-</div>
+    <h2 class="heading" data-kk="Біздің қызметтер" data-ru="Наши услуги">
+        Біздің қызметтер
+    </h2>
+
+    <div class="cards">
+
+        <div class="card">
+            <div class="gold">01 / WEBSITE</div>
+            <h3 data-kk="Сайт жасау" data-ru="Создание сайтов">Сайт жасау</h3>
+            <p data-kk="Бизнеске арналған заманауи бір беттік сайт."
+               data-ru="Современный одностраничный сайт для бизнеса.">
+               Бизнеске арналған заманауи бір беттік сайт.
+            </p>
+            <div class="price">15 000 ₸+</div>
+            <a class="btn" href="https://wa.me/77478984752?text=Сайт%20жасауға%20тапсырыс%20бергім%20келеді"
+               target="_blank">Тапсырыс беру →</a>
+        </div>
+
+        <div class="card">
+            <div class="gold">02 / DESIGN</div>
+            <h3 data-kk="Веб-дизайн" data-ru="Веб-дизайн">Веб-дизайн</h3>
+            <p data-kk="Брендіңізге сай ерекше интерфейс."
+               data-ru="Уникальный интерфейс в стиле вашего бренда.">
+               Брендіңізге сай ерекше интерфейс.
+            </p>
+            <div class="price">10 000 ₸+</div>
+            <a class="btn" href="https://wa.me/77478984752?text=Веб-дизайнға%20тапсырыс%20бергім%20келеді"
+               target="_blank">Тапсырыс беру →</a>
+        </div>
+
+        <div class="card">
+            <div class="gold">03 / MOBILE</div>
+            <h3 data-kk="Мобильді нұсқа" data-ru="Мобильная версия">Мобильді нұсқа</h3>
+            <p data-kk="Телефонға бейімделген ыңғайлы сайт."
+               data-ru="Удобный сайт, адаптированный для телефона.">
+               Телефонға бейімделген ыңғайлы сайт.
+            </p>
+            <div class="price">5 000 ₸+</div>
+            <a class="btn" href="https://wa.me/77478984752?text=Мобильді%20сайтқа%20тапсырыс%20бергім%20келеді"
+               target="_blank">Тапсырыс беру →</a>
+        </div>
+
+    </div>
 </section>
+
+<!-- PORTFOLIO -->
 
 <section class="portfolio" id="portfolio">
-<h2 class="heading" data-kk="Таңдаулы жобалар" data-ru="Избранные проекты">Таңдаулы <span class="gold">жобалар</span></h2>
-<div class="cards">
-<div class="project">
-<h3>AIDAI Flowers</h3>
-<p data-kk="Гүл дүкеніне арналған каталог сайты." data-ru="Сайт-каталог для цветочного магазина.">Гүл дүкеніне арналған каталог сайты.</p>
-<a class="btn" href="#aidai-details">Жобаны көру →</a>
-</div>
-<div class="project">
-<h3>Ustaz Hub</h3>
-<p data-kk="Мұғалімдерге арналған білім платформасы." data-ru="Образовательная платформа для учителей.">Мұғалімдерге арналған білім платформасы.</p>
-<a class="btn" href="https://wa.me/77478984752?text=Ustaz%20Hub%20жобасы%20туралы%20білгім%20келеді" target="_blank">Жобаны көру →</a>
-</div>
-<div class="project">
-<h3>Business Pro</h3>
-<p data-kk="Шағын бизнеске арналған веб-сайт." data-ru="Сайт для малого бизнеса.">Шағын бизнеске арналған веб-сайт.</p>
-<a class="btn" href="https://wa.me/77478984752?text=Business%20Pro%20жобасы%20туралы%20білгім%20келеді" target="_blank">Жобаны көру →</a>
-</div>
-</div>
+    <h2 class="heading" data-kk="Таңдаулы жобалар" data-ru="Избранные проекты">
+        Таңдаулы жобалар
+    </h2>
+
+    <div class="cards">
+
+        <div class="project">
+            <h3>AIDAI Flowers</h3>
+            <p data-kk="Гүл дүкеніне арналған каталог сайты."
+               data-ru="Сайт-каталог для цветочного магазина.">
+               Гүл дүкеніне арналған каталог сайты.
+            </p>
+            <a class="btn" href="#aidai-details"
+               data-kk="Жобаны көру →"
+               data-ru="Смотреть проект →">Жобаны көру →</a>
+        </div>
+
+        <div class="project">
+            <h3>Ustaz Hub</h3>
+            <p data-kk="Мұғалімдерге арналған білім платформасы."
+               data-ru="Образовательная платформа для учителей.">
+               Мұғалімдерге арналған білім платформасы.
+            </p>
+            <a class="btn"
+               href="https://wa.me/77478984752?text=Ustaz%20Hub%20жобасы%20туралы%20білгім%20келеді"
+               target="_blank">Жобаны көру →</a>
+        </div>
+
+        <div class="project">
+            <h3>Business Pro</h3>
+            <p data-kk="Шағын бизнеске арналған веб-сайт."
+               data-ru="Сайт для малого бизнеса.">
+               Шағын бизнеске арналған веб-сайт.
+            </p>
+            <a class="btn"
+               href="https://wa.me/77478984752?text=Business%20Pro%20жобасы%20туралы%20білгім%20келеді"
+               target="_blank">Жобаны көру →</a>
+        </div>
+
+    </div>
 </section>
-  <section id="aidai-details">
-    <h2 class="heading">AIDAI Flowers</h2>
-    <p>Гүл дүкеніне арналған заманауи каталог сайты.</p>
 
-    <h3>Жоба мүмкіндіктері</h3>
-    <ul>
-        <li>Гүлдер каталогы</li>
-        <li>Өнімдер туралы ақпарат</li>
-        <li>Қазақша және орысша тіл</li>
-        <li>WhatsApp арқылы тапсырыс</li>
-        <li>Мобильді дизайн</li>
-    </ul>
+<!-- AIDAI FLOWERS DETAILS -->
 
-    <a class="btn" href="https://wa.me/77478984752" target="_blank">
-        Тапсырыс беру →
-    </a>
-  </section>
+<section class="details" id="aidai-details">
+    <div class="detail-box">
+
+        <div class="detail-label">FEATURED PROJECT / 01</div>
+
+        <h2>AIDAI <span class="gold">Flowers</span></h2>
+
+        <p class="detail-description"
+           data-kk="AIDAI Flowers — гүл дүкеніне арналған заманауи каталог сайты. Сайт арқылы клиенттер гүл түрлерімен танысып, дүкенмен WhatsApp арқылы байланыса алады."
+           data-ru="AIDAI Flowers — современный сайт-каталог для цветочного магазина. Клиенты могут ознакомиться с цветами и связаться с магазином через WhatsApp.">
+           AIDAI Flowers — гүл дүкеніне арналған заманауи каталог сайты. Сайт арқылы клиенттер гүл түрлерімен танысып, дүкенмен WhatsApp арқылы байланыса алады.
+        </p>
+
+        <h3 class="detail-heading"
+            data-kk="Жоба мүмкіндіктері"
+            data-ru="Возможности проекта">
+            Жоба мүмкіндіктері
+        </h3>
+
+        <div class="features">
+
+            <div class="feature">
+                <span>✦</span>
+                <span data-kk="Гүлдер каталогы" data-ru="Каталог цветов">Гүлдер каталогы</span>
+            </div>
+
+            <div class="feature">
+                <span>✦</span>
+                <span data-kk="Өнімдер туралы ақпарат" data-ru="Информация о товарах">Өнімдер туралы ақпарат</span>
+            </div>
+
+            <div class="feature">
+                <span>✦</span>
+                <span data-kk="Қазақша және орысша тіл" data-ru="Казахский и русский языки">Қазақша және орысша тіл</span>
+            </div>
+
+            <div class="feature">
+                <span>✦</span>
+                <span data-kk="WhatsApp арқылы тапсырыс" data-ru="Заказ через WhatsApp">WhatsApp арқылы тапсырыс</span>
+            </div>
+
+            <div class="feature">
+                <span>✦</span>
+                <span data-kk="Мобильді дизайн" data-ru="Мобильный дизайн">Мобильді дизайн</span>
+            </div>
+
+            <div class="feature">
+                <span>✦</span>
+                <span data-kk="Заманауи интерфейс" data-ru="Современный интерфейс">Заманауи интерфейс</span>
+            </div>
+
+        </div>
+
+        <h3 class="detail-heading"
+            data-kk="Жоба туралы"
+            data-ru="О проекте">
+            Жоба туралы
+        </h3>
+
+        <p class="detail-description"
+           data-kk="Бұл жобаның мақсаты — гүл дүкенінің өнімдерін интернетте таныстыру және клиенттерге тапсырыс беруді жеңілдету."
+           data-ru="Цель проекта — представить товары цветочного магазина в интернете и упростить оформление заказов для клиентов.">
+           Бұл жобаның мақсаты — гүл дүкенінің өнімдерін интернетте таныстыру және клиенттерге тапсырыс беруді жеңілдету.
+        </p>
+
+        <div class="detail-actions">
+            <a class="btn"
+               href="https://wa.me/77478984752?text=AIDAI%20Flowers%20жобасына%20тапсырыс%20бергім%20келеді"
+               target="_blank"
+               data-kk="Тапсырыс беру →"
+               data-ru="Заказать →">
+               Тапсырыс беру →
+            </a>
+
+            <a class="back-link" href="#portfolio"
+               data-kk="← Жобаларға қайту"
+               data-ru="← Назад к проектам">
+               ← Жобаларға қайту
+            </a>
+        </div>
+
+    </div>
+</section>
+
+<!-- CONTACT -->
 
 <section class="contact" id="contact">
-<h2 class="heading" data-kk="Жобаңызды талқылайық" data-ru="Обсудим ваш проект">Жобаңызды талқылайық</h2>
-<p data-kk="Сайт жасатқыңыз келе ме? WhatsApp арқылы жазыңыз." data-ru="Хотите заказать сайт? Напишите нам в WhatsApp.">Сайт жасатқыңыз келе ме? WhatsApp арқылы жазыңыз.</p>
-<form onsubmit="sendOrder(event)" class="order-form">
-  <input id="clientName" type="text" placeholder="Атыңыз" required>
-  <input id="clientPhone" type="tel" placeholder="Телефон нөміріңіз" required>
-  <select id="clientService" required>
-    <option value="">Қызметті таңдаңыз</option>
-    <option>Сайт жасау</option>
-    <option>Веб-дизайн</option>
-    <option>Мобильді нұсқа</option>
-  </select>
-  <button class="btn" type="submit">Өтінім жіберу →</button>
-</form>
-  <a class="btn" href="https://wa.me/77478984752" target="_blank">WhatsApp →</a>
+    <h2 class="heading"
+        data-kk="Жобаңызды талқылайық"
+        data-ru="Обсудим ваш проект">
+        Жобаңызды талқылайық
+    </h2>
+
+    <p data-kk="Сайт жасатқыңыз келе ме? WhatsApp арқылы жазыңыз."
+       data-ru="Хотите заказать сайт? Напишите нам в WhatsApp.">
+       Сайт жасатқыңыз келе ме? WhatsApp арқылы жазыңыз.
+    </p>
+
+    <form onsubmit="sendOrder(event)" class="order-form">
+
+        <input id="clientName" type="text"
+               placeholder="Атыңыз" required>
+
+        <input id="clientPhone" type="tel"
+               placeholder="Телефон нөміріңіз" required>
+
+        <select id="clientService" required>
+            <option value="">Қызметті таңдаңыз</option>
+            <option value="Сайт жасау">Сайт жасау</option>
+            <option value="Веб-дизайн">Веб-дизайн</option>
+            <option value="Мобильді нұсқа">Мобильді нұсқа</option>
+        </select>
+
+        <button class="btn" type="submit"
+                data-kk="Өтінім жіберу →"
+                data-ru="Отправить заявку →">
+            Өтінім жіберу →
+        </button>
+
+    </form>
+
+    <a class="btn" href="https://wa.me/77478984752"
+       target="_blank">WhatsApp →</a>
 </section>
 
-<footer>© 2026 WebCraft. All rights reserved.</footer>
+<footer>
+    © 2026 WebCraft. All rights reserved.
+</footer>
 
 <script>
-let currentLang="kk";
-function toggleLang(){
-currentLang=currentLang==="kk"?"ru":"kk";
-document.querySelectorAll("[data-kk]").forEach(el=>{
-el.textContent=el.dataset[currentLang];
-});
-document.querySelector(".lang").textContent=currentLang==="kk"?"RU":"ҚАЗ";
-document.documentElement.lang=currentLang;
+let currentLang = "kk";
+
+function toggleLang() {
+    currentLang = currentLang === "kk" ? "ru" : "kk";
+
+    document.querySelectorAll("[data-kk]").forEach(el => {
+        el.textContent = el.dataset[currentLang];
+    });
+
+    document.querySelector(".lang").textContent =
+        currentLang === "kk" ? "RU" : "ҚАЗ";
+
+    document.documentElement.lang = currentLang;
 }
+
 function sendOrder(event) {
-  event.preventDefault();
+    event.preventDefault();
 
-  const name = document.getElementById("clientName").value;
-  const phone = document.getElementById("clientPhone").value;
-  const service = document.getElementById("clientService").value;
+    const name = document.getElementById("clientName").value;
+    const phone = document.getElementById("clientPhone").value;
+    const service = document.getElementById("clientService").value;
 
-  const message = `Сәлеметсіз бе! Менің атым ${name}. Телефоным: ${phone}. Маған ${service} қажет.`;
+    const message =
+        `Сәлеметсіз бе! Менің атым ${name}. Телефоным: ${phone}. Маған ${service} қажет.`;
 
-  window.open("https://wa.me/77478984752?text=" + encodeURIComponent(message), "_blank");
+    window.open(
+        "https://wa.me/77478984752?text=" +
+        encodeURIComponent(message),
+        "_blank"
+    );
 }
 </script>
+
 </body>
 </html>
