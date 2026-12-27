@@ -201,8 +201,6 @@ section {
     opacity: .25;
 }
 
-/* AIDAI FLOWERS DETAILS */
-
 .details {
     background: #0b0b0b;
 }
@@ -429,11 +427,10 @@ footer {
                Бизнеске арналған заманауи бір беттік сайт.
             </p>
             <div class="price">15 000 ₸+</div>
-<a class="btn"
-   href="https://wa.me/77478984752?text=Сайт%20жасауға%20тапсырыс%20бергім%20келеді"
-   target="_blank"
-   data-kk="Тапсырыс беру →"
-   data-ru="Заказать →">Тапсырыс беру →</a>
+            <a class="btn" href="#"
+               onclick="sendQuickOrder(event, 'Сайт жасауға тапсырыс бергім келеді', 'Хочу заказать создание сайта')"
+               data-kk="Тапсырыс беру →"
+               data-ru="Заказать →">Тапсырыс беру →</a>
         </div>
 
         <div class="card">
@@ -444,10 +441,10 @@ footer {
                Брендіңізге сай ерекше интерфейс.
             </p>
             <div class="price">10 000 ₸+</div>
-<a class="btn" href="https://wa.me/77478984752?text=Веб-дизайнға%20тапсырыс%20бергім%20келеді"
-   target="_blank"
-   data-kk="Тапсырыс беру →"
-   data-ru="Заказать →">Тапсырыс беру →</a>
+            <a class="btn" href="#"
+               onclick="sendQuickOrder(event, 'Веб-дизайнға тапсырыс бергім келеді', 'Хочу заказать веб-дизайн')"
+               data-kk="Тапсырыс беру →"
+               data-ru="Заказать →">Тапсырыс беру →</a>
         </div>
 
         <div class="card">
@@ -458,10 +455,10 @@ footer {
                Телефонға бейімделген ыңғайлы сайт.
             </p>
             <div class="price">5 000 ₸+</div>
-<a class="btn" href="https://wa.me/77478984752?text=Мобильді%20сайтқа%20тапсырыс%20бергім%20келеді"
-   target="_blank"
-   data-kk="Тапсырыс беру →"
-   data-ru="Заказать →">Тапсырыс беру →</a>
+            <a class="btn" href="#"
+               onclick="sendQuickOrder(event, 'Мобильді сайтқа тапсырыс бергім келеді', 'Хочу заказать мобильную версию сайта')"
+               data-kk="Тапсырыс беру →"
+               data-ru="Заказать →">Тапсырыс беру →</a>
         </div>
 
     </div>
@@ -488,29 +485,27 @@ footer {
         </div>
 
         <div class="project">
-    <h3>Ustaz Hub</h3>
-    <p data-kk="Мұғалімдерге арналған білім платформасы."
-       data-ru="Образовательная платформа для учителей.">
-       Мұғалімдерге арналған білім платформасы.
-    </p>
-    <a class="btn"
-       href="https://wa.me/77478984752?text=Ustaz%20Hub%20жобасы%20туралы%20білгім%20келеді"
-       target="_blank"
-       data-kk="Жобаны көру →"
-       data-ru="Посмотреть проект →">Жобаны көру →</a>
+            <h3>Ustaz Hub</h3>
+            <p data-kk="Мұғалімдерге арналған білім платформасы."
+               data-ru="Образовательная платформа для учителей.">
+               Мұғалімдерге арналған білім платформасы.
+            </p>
+            <a class="btn" href="#"
+               onclick="sendQuickOrder(event, 'Ustaz Hub жобасы туралы білгім келеді', 'Хочу узнать о проекте Ustaz Hub')"
+               data-kk="Жобаны көру →"
+               data-ru="Посмотреть проект →">Жобаны көру →</a>
         </div>
 
         <div class="project">
-    <h3>Business Pro</h3>
-    <p data-kk="Шағын бизнеске арналған веб-сайт."
-       data-ru="Сайт для малого бизнеса.">
-       Шағын бизнеске арналған веб-сайт.
-    </p>
-    <a class="btn"
-       href="https://wa.me/77478984752?text=Business%20Pro%20жобасы%20туралы%20білгім%20келеді"
-       target="_blank"
-       data-kk="Жобаны көру →"
-       data-ru="Посмотреть проект →">Жобаны көру →</a>
+            <h3>Business Pro</h3>
+            <p data-kk="Шағын бизнеске арналған веб-сайт."
+               data-ru="Сайт для малого бизнеса.">
+               Шағын бизнеске арналған веб-сайт.
+            </p>
+            <a class="btn" href="#"
+               onclick="sendQuickOrder(event, 'Business Pro жобасы туралы білгім келеді', 'Хочу узнать о проекте Business Pro')"
+               data-kk="Жобаны көру →"
+               data-ru="Посмотреть проект →">Жобаны көру →</a>
         </div>
 
     </div>
@@ -584,9 +579,8 @@ footer {
         </p>
 
         <div class="detail-actions">
-            <a class="btn"
-               href="https://wa.me/77478984752?text=AIDAI%20Flowers%20жобасына%20тапсырыс%20бергім%20келеді"
-               target="_blank"
+            <a class="btn" href="#"
+               onclick="sendQuickOrder(event, 'AIDAI Flowers жобасына тапсырыс бергім келеді', 'Хочу заказать проект AIDAI Flowers')"
                data-kk="Тапсырыс беру →"
                data-ru="Заказать →">
                Тапсырыс беру →
@@ -619,25 +613,33 @@ footer {
     <form onsubmit="sendOrder(event)" class="order-form">
 
         <input id="clientName" type="text"
-       placeholder="Атыңыз"
-       data-kk-placeholder="Атыңыз"
-       data-ru-placeholder="Ваше имя"
-       required>
+               placeholder="Атыңыз"
+               data-kk-placeholder="Атыңыз"
+               data-ru-placeholder="Ваше имя"
+               required>
 
-<input id="clientPhone" type="tel"
-       placeholder="Телефон нөміріңіз"
-       data-kk-placeholder="Телефон нөміріңіз"
-       data-ru-placeholder="Номер телефона"
-       required>
+        <input id="clientPhone" type="tel"
+               placeholder="Телефон нөміріңіз"
+               data-kk-placeholder="Телефон нөміріңіз"
+               data-ru-placeholder="Номер телефона"
+               required>
 
-<select id="clientService" required>
-    <option value=""
-            data-kk="Қызметті таңдаңыз"
-            data-ru="Выберите услугу">Қызметті таңдаңыз</option>
-</select>
-            <option value="Сайт жасау">Сайт жасау</option>
-            <option value="Веб-дизайн">Веб-дизайн</option>
-            <option value="Мобильді нұсқа">Мобильді нұсқа</option>
+        <select id="clientService" required>
+            <option value=""
+                    data-kk="Қызметті таңдаңыз"
+                    data-ru="Выберите услугу">Қызметті таңдаңыз</option>
+
+            <option value="website"
+                    data-kk="Сайт жасау"
+                    data-ru="Создание сайта">Сайт жасау</option>
+
+            <option value="design"
+                    data-kk="Веб-дизайн"
+                    data-ru="Веб-дизайн">Веб-дизайн</option>
+
+            <option value="mobile"
+                    data-kk="Мобильді нұсқа"
+                    data-ru="Мобильная версия">Мобильді нұсқа</option>
         </select>
 
         <button class="btn" type="submit"
@@ -648,8 +650,10 @@ footer {
 
     </form>
 
-    <a class="btn" href="https://wa.me/77478984752"
-       target="_blank">WhatsApp →</a>
+    <a class="btn" href="#"
+       onclick="sendQuickOrder(event, 'WebCraft студиясымен байланысқым келеді', 'Хочу связаться со студией WebCraft')">
+       WhatsApp →
+    </a>
 </section>
 
 <footer>
@@ -658,6 +662,8 @@ footer {
 
 <script>
 let currentLang = "kk";
+
+// LANGUAGE SWITCH
 
 function toggleLang() {
     currentLang = currentLang === "kk" ? "ru" : "kk";
@@ -670,22 +676,40 @@ function toggleLang() {
         el.placeholder = el.dataset[currentLang];
     });
 
-    document.querySelectorAll("[data-kk-option]").forEach(el => {
-        el.textContent = el.dataset[currentLang];
-    });
-
     document.querySelector(".lang").textContent =
         currentLang === "kk" ? "RU" : "ҚАЗ";
 
     document.documentElement.lang = currentLang;
 }
 
+// WHATSAPP QUICK ORDER
+
+function sendQuickOrder(event, kkMessage, ruMessage) {
+    event.preventDefault();
+
+    const message = currentLang === "ru"
+        ? ruMessage
+        : kkMessage;
+
+    window.open(
+        "https://wa.me/77478984752?text=" +
+        encodeURIComponent(message),
+        "_blank"
+    );
+}
+
+// CONTACT FORM
+
 function sendOrder(event) {
     event.preventDefault();
 
-    const name = document.getElementById("clientName").value;
-    const phone = document.getElementById("clientPhone").value;
-    const service = document.getElementById("clientService").value;
+    const name = document.getElementById("clientName").value.trim();
+    const phone = document.getElementById("clientPhone").value.trim();
+
+    const serviceSelect = document.getElementById("clientService");
+    const selectedOption = serviceSelect.options[serviceSelect.selectedIndex];
+
+    const service = selectedOption.dataset[currentLang];
 
     let message;
 
