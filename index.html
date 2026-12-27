@@ -646,6 +646,14 @@ function toggleLang() {
         el.textContent = el.dataset[currentLang];
     });
 
+    document.querySelectorAll("[data-kk-placeholder]").forEach(el => {
+        el.placeholder = el.dataset[currentLang];
+    });
+
+    document.querySelectorAll("[data-kk-option]").forEach(el => {
+        el.textContent = el.dataset[currentLang];
+    });
+
     document.querySelector(".lang").textContent =
         currentLang === "kk" ? "RU" : "ҚАЗ";
 
@@ -659,8 +667,15 @@ function sendOrder(event) {
     const phone = document.getElementById("clientPhone").value;
     const service = document.getElementById("clientService").value;
 
-    const message =
-        `Сәлеметсіз бе! Менің атым ${name}. Телефоным: ${phone}. Маған ${service} қажет.`;
+    let message;
+
+    if (currentLang === "ru") {
+        message =
+            `Здравствуйте! Меня зовут ${name}. Мой номер телефона: ${phone}. Мне нужна услуга: ${service}.`;
+    } else {
+        message =
+            `Сәлеметсіз бе! Менің атым ${name}. Телефон нөмірім: ${phone}. Маған ${service} қызметі қажет.`;
+    }
 
     window.open(
         "https://wa.me/77478984752?text=" +
